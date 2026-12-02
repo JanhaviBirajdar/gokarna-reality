@@ -1,0 +1,481 @@
+{
+  "properties": [
+    {
+      "propertyId": "GR-PUN-101",
+      "title": "Baner–Pashan Crest Residential Plot",
+      "city": "Pune",
+      "locality": "Baner",
+      "propertyType": "Residential",
+      "availability": "Available",
+      "areaSqFt": 4356,
+      "areaGuntha": 4,
+      "priceOnRequest": false,
+      "askingPrice": 28500000,
+      "roadAccess": {
+        "widthFt": 30,
+        "roadType": "Tarred Municipal Road",
+        "verified": false,
+        "note": "Demo specification — confirm exact DP road width on site and PMC plan."
+      },
+      "amenities": [
+        {
+          "name": "Boundary Demarcation Markers",
+          "verified": false
+        },
+        {
+          "name": "Municipal Water Line Proximity",
+          "verified": false
+        },
+        {
+          "name": "3-Phase Power Pole Nearby",
+          "verified": false
+        }
+      ],
+      "mapLocation": {
+        "lat": 18.559,
+        "lng": 73.7868,
+        "googleMapsUrl": "https://maps.google.com/?q=18.5590,73.7868",
+        "addressNote": "Approximate zone near Baner–Pashan Link corridor, Pune (Demo coordinates)."
+      },
+      "images": [
+        {
+          "url": "/images/plot-baner-residential.jpg",
+          "publicId": "demo-baner-1",
+          "caption": "Aerial perspective of sample Baner residential plot (Demo Imagery)"
+        },
+        {
+          "url": "/images/hero-pune-aerial.jpg",
+          "publicId": "demo-baner-2",
+          "caption": "Surrounding western Pune green corridor (Demo Imagery)"
+        }
+      ],
+      "videos": [],
+      "landmarks": [
+        {
+          "name": "Baner High Street",
+          "category": "Commercial & Dining",
+          "distanceKm": 2.1,
+          "verified": false
+        },
+        {
+          "name": "Pune–Bengaluru Highway (NH-48)",
+          "category": "Highway Access",
+          "distanceKm": 2.8,
+          "verified": false
+        },
+        {
+          "name": "Jupiter Hospital Baner",
+          "category": "Healthcare",
+          "distanceKm": 3.4,
+          "verified": false
+        }
+      ],
+      "localityInsight": {
+        "summary": "Baner sits along Pune’s western residential and IT-adjacent corridor with established civic roads and access to NH-48.",
+        "dataSourceNote": "General Pune corridor context only — verify micro-location pricing and zoning independently.",
+        "isVerified": false
+      },
+      "verification": {
+        "isDemoData": true,
+        "ownershipNote": "Sample Demo Data — Actual 7/12 extract, title search, and seller KYC provided only for live verified listings.",
+        "approvalNote": "Indicative sample entry. Verify PMC zone certificate and NA order directly during due diligence.",
+        "verificationStatus": "Demo Sample"
+      },
+      "featured": true,
+      "description": "Sample demonstration listing representing a 4-guntha residential plot in Baner, West Pune. Replace with verified Gokarna Realty inventory via the Admin Panel.",
+      "_id": "demo-1",
+      "createdAt": "2026-12-02T14:10:55.012Z",
+      "updatedAt": "2026-12-02T14:10:55.012Z"
+    },
+    {
+      "propertyId": "GR-PUN-102",
+      "title": "Bavdhan Hillside Villa Plot",
+      "city": "Pune",
+      "locality": "Bavdhan",
+      "propertyType": "Residential",
+      "availability": "Available",
+      "areaSqFt": 5445,
+      "areaGuntha": 5,
+      "priceOnRequest": false,
+      "askingPrice": 24500000,
+      "roadAccess": {
+        "widthFt": 24,
+        "roadType": "Concrete Internal Access Road",
+        "verified": false,
+        "note": "Demo specification — confirm approach road width during site visit."
+      },
+      "amenities": [
+        {
+          "name": "Elevated Valley View Aspect",
+          "verified": false
+        },
+        {
+          "name": "Stone Retaining Edge",
+          "verified": false
+        },
+        {
+          "name": "Gated Layout Entry",
+          "verified": false
+        }
+      ],
+      "mapLocation": {
+        "lat": 18.5135,
+        "lng": 73.7798,
+        "googleMapsUrl": "https://maps.google.com/?q=18.5135,73.7798",
+        "addressNote": "Approximate zone in Bavdhan Khurd foothills, Pune (Demo coordinates)."
+      },
+      "images": [
+        {
+          "url": "/images/plot-bavdhan-hillview.jpg",
+          "publicId": "demo-bavdhan-1",
+          "caption": "Elevated hillside residential plot overlooking Pune valley (Demo Imagery)"
+        },
+        {
+          "url": "/images/hero-pune-aerial.jpg",
+          "publicId": "demo-bavdhan-2",
+          "caption": "Bavdhan green belt surroundings (Demo Imagery)"
+        }
+      ],
+      "videos": [],
+      "landmarks": [
+        {
+          "name": "Chandni Chowk Interchange",
+          "category": "Highway & Transit",
+          "distanceKm": 3.2,
+          "verified": false
+        },
+        {
+          "name": "Kothrud Vanaz Metro Station",
+          "category": "Metro Transit",
+          "distanceKm": 5.1,
+          "verified": false
+        },
+        {
+          "name": "Suryadatta Group Campus",
+          "category": "Education",
+          "distanceKm": 1.9,
+          "verified": false
+        }
+      ],
+      "localityInsight": {
+        "summary": "Bavdhan offers proximity to Chandni Chowk and Kothrud while bordering western Pune’s hillside greenery.",
+        "dataSourceNote": "General Pune corridor context — distances and road access are approximate demo values.",
+        "isVerified": false
+      },
+      "verification": {
+        "isDemoData": true,
+        "ownershipNote": "Sample Demo Data — No ownership claim is made for demo entries.",
+        "approvalNote": "Check slope/green-zone regulations and PMC/PMRDA sanctioned layout copy prior to purchase.",
+        "verificationStatus": "Demo Sample"
+      },
+      "featured": true,
+      "description": "Sample 5-guntha hillside residential plot concept in Bavdhan, Pune. Designed to showcase slope-aspect plotting and price-per-guntha comparison.",
+      "_id": "demo-2",
+      "createdAt": "2026-12-02T14:10:55.012Z",
+      "updatedAt": "2026-12-02T14:10:55.012Z"
+    },
+    {
+      "propertyId": "GR-PUN-103",
+      "title": "Kharadi Annex Commercial Corner Parcel",
+      "city": "Pune",
+      "locality": "Kharadi",
+      "propertyType": "Commercial",
+      "availability": "Available",
+      "areaSqFt": 8712,
+      "areaGuntha": 8,
+      "priceOnRequest": true,
+      "askingPrice": null,
+      "roadAccess": {
+        "widthFt": 60,
+        "roadType": "Two-Side Main Arterial Road Frontage",
+        "verified": false,
+        "note": "Demo specification — verify exact DP road alignment in PMC records."
+      },
+      "amenities": [
+        {
+          "name": "Dual Road Corner Exposure",
+          "verified": false
+        },
+        {
+          "name": "Levelled Plot Topography",
+          "verified": false
+        }
+      ],
+      "mapLocation": {
+        "lat": 18.5515,
+        "lng": 73.9417,
+        "googleMapsUrl": "https://maps.google.com/?q=18.5515,73.9417",
+        "addressNote": "Approximate zone in Kharadi East corridor, Pune (Demo coordinates)."
+      },
+      "images": [
+        {
+          "url": "/images/plot-kharadi-commercial.jpg",
+          "publicId": "demo-kharadi-1",
+          "caption": "Corner commercial land parcel near East Pune arterial road (Demo Imagery)"
+        }
+      ],
+      "videos": [],
+      "landmarks": [
+        {
+          "name": "EON IT Park Kharadi",
+          "category": "IT Hub",
+          "distanceKm": 2.6,
+          "verified": false
+        },
+        {
+          "name": "Pune–Nagar Highway",
+          "category": "Highway Access",
+          "distanceKm": 2.3,
+          "verified": false
+        },
+        {
+          "name": "Pune International Airport",
+          "category": "Airport",
+          "distanceKm": 8.4,
+          "verified": false
+        }
+      ],
+      "localityInsight": {
+        "summary": "Kharadi is a primary East Pune commercial & IT employment hub along the Mula-Mutha corridor.",
+        "dataSourceNote": "General Pune corridor context — asking price set to Price on Request for demo illustration.",
+        "isVerified": false
+      },
+      "verification": {
+        "isDemoData": true,
+        "ownershipNote": "Sample Demo Data — Contact Gokarna Realty to review verified commercial mandates.",
+        "approvalNote": "Commercial FSI and zone usage must be confirmed from sanctioned PMC development plan.",
+        "verificationStatus": "Demo Sample"
+      },
+      "featured": true,
+      "description": "Sample 8-guntha commercial corner land listing in Kharadi, East Pune demonstrating Price on Request workflow and commercial comparison metrics.",
+      "_id": "demo-3",
+      "createdAt": "2026-12-02T14:10:55.012Z",
+      "updatedAt": "2026-12-02T14:10:55.012Z"
+    },
+    {
+      "propertyId": "GR-PUN-104",
+      "title": "Pirangut–Paud Road Farmhouse & Agri Estate",
+      "city": "Pune",
+      "locality": "Pirangut",
+      "propertyType": "Agricultural",
+      "availability": "Available",
+      "areaSqFt": 21780,
+      "areaGuntha": 20,
+      "priceOnRequest": false,
+      "askingPrice": 16500000,
+      "roadAccess": {
+        "widthFt": 20,
+        "roadType": "WBM / Murum Approach Road",
+        "verified": false,
+        "note": "Demo specification — verify legal right-of-way (Vahiwat) on 7/12 extract."
+      },
+      "amenities": [
+        {
+          "name": "Natural Gentle Contour",
+          "verified": false
+        },
+        {
+          "name": "Borewell Feasibility Zone",
+          "verified": false
+        }
+      ],
+      "mapLocation": {
+        "lat": 18.5092,
+        "lng": 73.6838,
+        "googleMapsUrl": "https://maps.google.com/?q=18.5092,73.6838",
+        "addressNote": "Approximate zone along Paud Road near Pirangut, Pune (Demo coordinates)."
+      },
+      "images": [
+        {
+          "url": "/images/plot-pirangut-agricultural.jpg",
+          "publicId": "demo-pirangut-1",
+          "caption": "Scenic green agricultural parcel near Pirangut hills, West Pune (Demo Imagery)"
+        }
+      ],
+      "videos": [],
+      "landmarks": [
+        {
+          "name": "Paud Road (SH-57)",
+          "category": "State Highway",
+          "distanceKm": 1.5,
+          "verified": false
+        },
+        {
+          "name": "Hinjewadi Phase 3",
+          "category": "IT Corridor",
+          "distanceKm": 9.8,
+          "verified": false
+        },
+        {
+          "name": "Chandni Chowk",
+          "category": "City Junction",
+          "distanceKm": 13.5,
+          "verified": false
+        }
+      ],
+      "localityInsight": {
+        "summary": "Pirangut along Paud Road connects western Pune to the Mulshi valley agricultural belt.",
+        "dataSourceNote": "General Pune corridor context — agricultural land eligibility in Maharashtra requires buyer verification.",
+        "isVerified": false
+      },
+      "verification": {
+        "isDemoData": true,
+        "ownershipNote": "Sample Demo Data — Agricultural land transactions require farmer-status / legal eligibility checks.",
+        "approvalNote": "Zone classification (Agri / Green / No-Development) must be verified on PMRDA DP map.",
+        "verificationStatus": "Demo Sample"
+      },
+      "featured": true,
+      "description": "Sample half-acre (20 guntha) agricultural land listing in Pirangut, Pune West. Demonstrates agricultural parcel disclosures and per-guntha pricing.",
+      "_id": "demo-4",
+      "createdAt": "2026-12-02T14:10:55.012Z",
+      "updatedAt": "2026-12-02T14:10:55.012Z"
+    },
+    {
+      "propertyId": "GR-PUN-105",
+      "title": "Undri–NIBM Annex Villa Plot",
+      "city": "Pune",
+      "locality": "Undri",
+      "propertyType": "Residential",
+      "availability": "Reserved",
+      "areaSqFt": 3267,
+      "areaGuntha": 3,
+      "priceOnRequest": false,
+      "askingPrice": 12800000,
+      "roadAccess": {
+        "widthFt": 24,
+        "roadType": "Paved Internal Society Road",
+        "verified": false,
+        "note": "Demo specification — reserved status sample."
+      },
+      "amenities": [
+        {
+          "name": "Compound Wall",
+          "verified": false
+        },
+        {
+          "name": "Street Lighting Nearby",
+          "verified": false
+        }
+      ],
+      "mapLocation": {
+        "lat": 18.4559,
+        "lng": 73.9082,
+        "googleMapsUrl": "https://maps.google.com/?q=18.4559,73.9082",
+        "addressNote": "Approximate zone in Undri, South-East Pune (Demo coordinates)."
+      },
+      "images": [
+        {
+          "url": "/images/plot-baner-residential.jpg",
+          "publicId": "demo-undri-1",
+          "caption": "Sample residential villa plot in Undri, South Pune (Demo Imagery)"
+        }
+      ],
+      "videos": [],
+      "landmarks": [
+        {
+          "name": "NIBM Road Junction",
+          "category": "Urban Hub",
+          "distanceKm": 2.9,
+          "verified": false
+        },
+        {
+          "name": "Corinthians Club Area",
+          "category": "Landmark",
+          "distanceKm": 1.8,
+          "verified": false
+        },
+        {
+          "name": "Pune–Solapur Highway (NH-65)",
+          "category": "Highway Access",
+          "distanceKm": 6.2,
+          "verified": false
+        }
+      ],
+      "localityInsight": {
+        "summary": "Undri lies in South-East Pune with growing residential layouts adjoining NIBM Annex and Kondhwa.",
+        "dataSourceNote": "General Pune corridor context — sample entry marked Reserved to demonstrate availability filtering.",
+        "isVerified": false
+      },
+      "verification": {
+        "isDemoData": true,
+        "ownershipNote": "Sample Demo Data.",
+        "approvalNote": "Verify PMC merger boundary & sanctioned layout details directly.",
+        "verificationStatus": "Demo Sample"
+      },
+      "featured": false,
+      "description": "Sample 3-guntha residential plot in Undri, South-East Pune marked as Reserved to demonstrate inventory status filters.",
+      "_id": "demo-5",
+      "createdAt": "2026-12-02T14:10:55.012Z",
+      "updatedAt": "2026-12-02T14:10:55.012Z"
+    },
+    {
+      "propertyId": "GR-PUN-106",
+      "title": "Wagholi–Kesnand Highway Frontage Plot",
+      "city": "Pune",
+      "locality": "Wagholi",
+      "propertyType": "Commercial",
+      "availability": "Sold",
+      "areaSqFt": 6534,
+      "areaGuntha": 6,
+      "priceOnRequest": false,
+      "askingPrice": 21000000,
+      "roadAccess": {
+        "widthFt": 40,
+        "roadType": "Asphalt Arterial Link Road",
+        "verified": false,
+        "note": "Demo specification — marked Sold to illustrate closed inventory."
+      },
+      "amenities": [
+        {
+          "name": "Wide Frontage Access",
+          "verified": false
+        }
+      ],
+      "mapLocation": {
+        "lat": 18.5808,
+        "lng": 73.9806,
+        "googleMapsUrl": "https://maps.google.com/?q=18.5808,73.9806",
+        "addressNote": "Approximate zone in Wagholi, East Pune (Demo coordinates)."
+      },
+      "images": [
+        {
+          "url": "/images/plot-kharadi-commercial.jpg",
+          "publicId": "demo-wagholi-1",
+          "caption": "Sample commercial plot in Wagholi, East Pune (Demo Imagery)"
+        }
+      ],
+      "videos": [],
+      "landmarks": [
+        {
+          "name": "Pune–Ahilyanagar Highway",
+          "category": "Highway",
+          "distanceKm": 1.2,
+          "verified": false
+        },
+        {
+          "name": "Kharadi IT Corridor",
+          "category": "Commercial",
+          "distanceKm": 5.8,
+          "verified": false
+        }
+      ],
+      "localityInsight": {
+        "summary": "Wagholi serves as East Pune’s highway gateway linking Kharadi to the Pune–Ahilyanagar corridor.",
+        "dataSourceNote": "General Pune corridor context — sample entry marked Sold.",
+        "isVerified": false
+      },
+      "verification": {
+        "isDemoData": true,
+        "ownershipNote": "Sample Demo Data.",
+        "approvalNote": "Verify PMC merged-village DP zoning.",
+        "verificationStatus": "Demo Sample"
+      },
+      "featured": false,
+      "description": "Sample 6-guntha commercial plot in Wagholi, East Pune demonstrating Sold listing visibility and historical reference.",
+      "_id": "demo-6",
+      "createdAt": "2026-12-02T14:10:55.012Z",
+      "updatedAt": "2026-12-02T14:10:55.012Z"
+    }
+  ],
+  "enquiries": []
+}
